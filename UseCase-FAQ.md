@@ -12,7 +12,7 @@ flowchart LR
 
 	subgraph FAQService["FAQ"]
 		direction LR
-		list["젠체 조회"]
+		list["전체 조회"]
 	end
 
 	admin --> FAQManagementService
