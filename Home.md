@@ -4,7 +4,7 @@
 
 ### Interface
 
-- [API Architecture](https://github.com/HelloPy-Korea/hellopy-backend/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95#:~:text=Home-,HelloPY%20API%20%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98,-UseCase%20FAQ)
+- [API Architecture](https://github.com/HelloPy-Korea/hellopy-backend/wiki/HelloPY-API-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 - [Swagger](https://github.com/HelloPy-Korea/hellopy-backend/wiki/Swagger)
 
 ### UseCase
